@@ -1,0 +1,10 @@
+# 通义千问 DashScope SDK（AI 模型调用）
+dashscope>=1.14.0
+
+# XML 解析与验证（验证 JMX 格式，可选但推荐）
+lxml>=4.9.0
+
+# Python 标准库（无需额外安装）
+# argparse - 命令行参数解析
+# csv     - CSV 文件读写
+# os, re, sys, time, math, random, logging, textwrap
